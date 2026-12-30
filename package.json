@@ -1,6 +1,6 @@
 {
   "name": "pandao-quote",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "private": true,
   "description": "编辑报价项目、折扣和税率，打印或导出报价单。",
   "license": "SEE LICENSE IN LICENSE",

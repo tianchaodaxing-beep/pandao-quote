@@ -1,5 +1,7 @@
 # Quote generator
 
+**v1.1.0** Use quote templates, discount and tax shortcuts, and preview the printable document.
+
 [Simplified Chinese](README.md) · English
 
 Edit quote items, discounts and tax, then print or export a quote.
@@ -20,7 +22,7 @@ Download and extract the ZIP, then open `index.html`. On Windows you can double-
 
 Spreadsheet import supports `.xlsx`, `.xls`, `.csv` and `.tsv`. Only the first worksheet is read. A spreadsheet is limited to 20,000 rows and 10 MB. Text-file support varies by tool.
 
-Spreadsheet templates and export headers follow the selected language. Chinese and English template headers can both be imported. User-entered content and numeric results are retained as entered. Data is processed on your device and is not uploaded by the tool. External feedback links open GitHub. Export any data you need before closing: inputs are not saved automatically.
+Spreadsheet templates and export headers follow the selected language. Chinese and English template headers can both be imported. User-entered content and numeric results are retained as entered. Data is processed on your device and is not uploaded by the tool. Export any data you need before closing: inputs are not saved automatically.
 
 ## Supported scope
 
@@ -45,3 +47,4 @@ Use the [issue tracker](https://github.com/tianchaodaxing-beep/pandao-quote/issu
 ## Contact
 
 Project enquiries and collaboration: [tianchaodaxing@gmail.com](mailto:tianchaodaxing@gmail.com)
+
